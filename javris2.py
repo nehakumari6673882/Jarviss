@@ -113,7 +113,7 @@ def handle_command(command):
         speak(answer)
 
 # Start Jarvis
-speak("kartik  ready hai, aap bol sakte hain")
+speak("Neha   ready hai, aap bol sakte hain")
 
 while True:
     command = listen()
